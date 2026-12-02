@@ -4,6 +4,8 @@
 
 ## 快速开始
 
+> 请阅读 <https://github.com/CherYou/sci-literature-search-skill> 的「快速开始」说明，并将 `sci-literature-search` 安装到我当前的 Agent 中。
+
 下载仓库中的 [SKILL.md](.agents/skills/sci-literature-search/SKILL.md)，放到目标项目的 `.agents/skills/sci-literature-search/SKILL.md`，在该项目开启能使用网页或学术搜索的新会话。如果使用其他支持自定义指令的 Agent，也可以直接加载这个文件。使用宿主原生搜索即可开始，无需 API 密钥。
 
 可以从这三个问题开始：
